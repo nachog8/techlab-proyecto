@@ -1,0 +1,14 @@
+{
+  "name": "techlab-product-manager",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de productos desarrollado para el desafío técnico de Talento Tech",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["api", "products", "fakestore", "nodejs", "talento-tech", "crud"],
+  "author": "Ignacio Guridi",
+  "license": "MIT"
+}
+
